@@ -1,0 +1,14 @@
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\bin\Debug\net8.0\task 1 advanced C#.exe
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\bin\Debug\net8.0\task 1 advanced C#.deps.json
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\bin\Debug\net8.0\task 1 advanced C#.runtimeconfig.json
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\bin\Debug\net8.0\task 1 advanced C#.dll
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\bin\Debug\net8.0\task 1 advanced C#.pdb
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.AssemblyInfoInputs.cache
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.AssemblyInfo.cs
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.csproj.CoreCompileInputs.cache
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.dll
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\refint\task 1 advanced C#.dll
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.pdb
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\task 1 advanced C#.genruntimeconfig.cache
+C:\Users\A7md\source\repos\task 1 advanced C#\task 1 advanced C#\obj\Debug\net8.0\ref\task 1 advanced C#.dll
